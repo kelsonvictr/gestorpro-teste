@@ -1,0 +1,59 @@
+.painel {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+/* flex-wrap = em tela pequena os cards quebram pra linha de baixo sozinhos */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  background: var(--cor-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--radius-grande);
+  box-shadow: var(--sombra-suave);
+  padding: 32px 24px;
+  text-align: center;
+  /* o card é um Link, então tira o sublinhado e a cor de link */
+  text-decoration: none;
+  color: var(--cor-texto);
+  font-weight: 700;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--cor-destaque);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(99, 102, 241, 0.18);
+}
+
+.card span {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+}
+
+/* display:block faz o número pular pra própria linha, em cima do rótulo */
+.card strong {
+  display: block;
+  font-size: 3.5rem;
+  color: var(--cor-destaque);
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+.alerta {
+  margin-top: 24px;
+  padding: 14px 18px;
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: var(--radius-media);
+  color: #92400e;
+  font-weight: 700;
+}

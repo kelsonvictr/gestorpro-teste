@@ -1,0 +1,90 @@
+.pagina {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.botaoNovo {
+  display: inline-block;
+  margin: 12px 0 20px;
+  padding: 12px 22px;
+  background: var(--cor-destaque);
+  color: #fff;
+  font-weight: 800;
+  border-radius: var(--radius-media);
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.3);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.botaoNovo:hover {
+  background: var(--cor-destaque-escura);
+  transform: translateY(-1px);
+}
+
+.cartao {
+  background: var(--cor-cartao);
+  border-radius: var(--radius-grande);
+  box-shadow: var(--sombra-suave);
+  overflow: hidden;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.tabela th {
+  background: var(--cor-destaque-clara);
+  color: var(--cor-destaque-escura);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+}
+
+.tabela tbody tr {
+  border-top: 1px solid var(--cor-borda);
+  transition: background 0.12s ease;
+}
+
+.tabela tbody tr:hover {
+  background: var(--cor-destaque-clara);
+}
+
+.acoes a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.acoes button {
+  border: 0;
+  background: transparent;
+  color: #b91c1c;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+}
+
+.acoes button:hover {
+  background: #fee2e2;
+}
+
+.estoqueBaixo {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 4px 12px;
+  background: #fef3c7;
+  color: #92400e;
+  font-weight: 700;
+  font-size: 0.78rem;
+  border-radius: 999px;
+  border: 1px solid #fbbf24;
+}
