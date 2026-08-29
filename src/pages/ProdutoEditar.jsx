@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react"
 import { useParams, useNavigate } from "react-router-dom"
-import axios from "axios"
+import api from "../api.js"
 import styles from "./ProdutoNovo.module.css"
 
 const ProdutoEditar = () => {
@@ -12,7 +12,7 @@ const ProdutoEditar = () => {
   const [categoria, setCategoria] = useState("")
 
   useEffect(() => {
-    axios.get("http://localhost:3000/produtos/" + id)
+    api.get("/produtos/" + id)
       .then((res) => {
         setNome(res.data.nome)
         setPreco(res.data.preco)
@@ -22,7 +22,7 @@ const ProdutoEditar = () => {
   }, [id])
 
   const salvar = () => {
-    axios.put("http://localhost:3000/produtos/" + id, {
+    api.put("/produtos/" + id, {
       nome: nome,
       preco: Number(preco),
       estoque: Number(estoque),

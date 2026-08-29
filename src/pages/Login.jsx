@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Link, useNavigate } from "react-router-dom"
-import axios from "axios"
+import api from "../api.js"
 import styles from "./Login.module.css"
 
 const Login = ({ aoEntrar }) => {
@@ -10,7 +10,7 @@ const Login = ({ aoEntrar }) => {
   const navigate = useNavigate()
 
   const entrar = () => {
-    axios.get("http://localhost:3000/usuarios?email=" + email)
+    api.get("/usuarios?email=" + email)
       .then((res) => {
         const usuario = res.data.find((u) => String(u.senha) === senha)
         if (usuario) {
